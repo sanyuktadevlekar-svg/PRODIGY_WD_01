@@ -1,0 +1,133 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: transparent;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  transition: background 0.3s;
+  z-index: 1000;
+}
+
+nav.scrolled {
+  background: #ffd8ae;
+}
+
+nav .logo {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+nav .menu {
+  display: flex;
+  list-style: none;
+}
+
+nav .menu li {
+  margin: 0 15px;
+}
+
+nav .menu a {
+  text-decoration: none;
+  color: #f0f0f0;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+nav .menu a:hover {
+  color: #3D2B1F;
+}
+
+/* Sections */
+section {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+}
+
+/* Backgrounds for sections */
+#home { background: #EFDECD; }
+#about { background: #C4A484; }
+#services { background: #AF804F; }
+#contact { background: #996515; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav .menu {
+    flex-direction: column;
+    background: #333;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 200px;
+    display: none;
+  }
+
+  nav .menu.active {
+    display: block;
+  }
+}
+.col{
+  width: 300px;
+  height: 300px;
+}
+.inspo{
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 45px;
+  font-weight: bolder;
+  padding-left: 3%;
+  color: #ffc803;
+  text-shadow:#996515;
+
+}
+table{
+  border-collapse: separate;
+  border-spacing: 15px;
+}
+.interior{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 35px;
+  font-weight: bold;
+  color: #3D2B1F;
+  text-decoration:dashed;
+}
+h5 ,p {
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow:20px;
+}
+.caption{
+  text-align: center;
+  font-size: 35px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #603a00;  
+  font-weight: bold;
+
+
+}
+h4{
+text-align: center;
+  font-weight: bold;
+  font-size: 25px;
+  color: #C4A484;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-style: italic;
+
+}
+h1{
+ font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
